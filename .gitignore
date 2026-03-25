@@ -1,0 +1,10 @@
+# 忽略 Qt 和 MSVC 编译生成的目录
+QtMsBuild/
+x64/
+
+# 忽略资源和仿真数据文件夹
+Resources/
+simu/
+CAMToolsQiLib.vcxproj.tar
+CGAL.rar
+CAMToolsQiLib.rar

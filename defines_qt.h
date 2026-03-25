@@ -1,0 +1,50 @@
+#pragma once
+
+#pragma once
+
+// QT
+#include <QObject>
+#include <QtPlugin>
+#include <QDebug>
+#include <QMessageBox>
+#include <QFileDialog>
+#include <QMenu>
+#include <QTreeWidget>
+#include <QDialogButtonBox>
+#include <QPushButton>
+#include <QStandardItemModel>
+#include <QString>
+#include <QStringLiteral>
+#include <QLabel>
+#include <QHash>
+#include <QMainWindow>
+#include <QTimer>
+#include <QThread>
+#include <QTableWidgetItem>
+#include <QWidgetAction>
+#include <QSpinBox>
+#include <QScrollBar>
+#include <QLayoutItem>
+#include <QFrame>
+#include <QLayout>
+#include <QColor>
+#include <QColorDialog>
+#include <QLineEdit>
+#include <QProgressBar>
+#include <QCoreApplication>
+#include <QMutex>
+#include <QStatusBar>
+#include <qreadwritelock>
+#include <QtCore5Compat/QTextCodec>
+#include <QtSql\QSqlError>
+#include <QtSql\QSqlQuery>
+#include <QtSql\QSqlRecord>
+#include <QMessageBox>
+#include <QDir>
+#include <QtSql\QSqlTableModel>
+#include <QDataStream>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QHeaderView>
+
+typedef std::shared_ptr <QTimer> PTR_Timer;

@@ -1,0 +1,569 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+***************************************************************************************************
+ Copyright (C) 2023 The Qt Company Ltd.
+ SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+***************************************************************************************************
+-->
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3EB44720-6784-46F9-968B-1E50A56C93F8}</ProjectGuid>
+    <Keyword>QtVS_v304</Keyword>
+    <WindowsTargetPlatformVersion Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">10.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformVersion Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">10.0</WindowsTargetPlatformVersion>
+    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt_defaults.props')">
+    <Import Project="$(QtMsBuild)\qt_defaults.props" />
+  </ImportGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="QtSettings">
+    <QtInstall>SIASUN_Libs_qt6.2.5</QtInstall>
+    <QtModules>core;gui;widgets</QtModules>
+    <QtBuildConfig>debug</QtBuildConfig>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="QtSettings">
+    <QtInstall>DUTSIMU_Libs_qt6.2.5</QtInstall>
+    <QtModules>core;gui;widgets</QtModules>
+    <QtBuildConfig>release</QtBuildConfig>
+  </PropertyGroup>
+  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') or !Exists('$(QtMsBuild)\qt.props')">
+    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />
+  </Target>
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <OutDir>$(SolutionDir)\..\..\$(Platform)\$(Configuration)\</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutDir>$(SolutionDir)\..\..\$(Platform)\$(Configuration)\</OutDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>..\CAMToolsOCCDll;..\CAMToolsDll;$(MACHINETOOLSIMU)\vtk9.3.0\include\;$(MACHINETOOLSIMU)\qt6.2.5\include;$(MACHINETOOLSIMU)\qt6.2.5\include\QtGui;$(MACHINETOOLSIMU)\qt6.2.5\include\QtWidgets;$(MACHINETOOLSIMU)\qt6.2.5\include\QtOpenGLWidgets;$(MACHINETOOLSIMU)\qt6.2.5\include\QtOpenGL;$(MACHINETOOLSIMU)\qt6.2.5\include\QtCore;$(MACHINETOOLSIMU)\occ7.7.0\include\;$(MACHINETOOLSIMU)\CLAF_Mini\include;$(MACHINETOOLSIMU)\assimp\include;$(MACHINETOOLSIMU)\eigen3.4.0;$(MACHINETOOLSIMU)/fcl/include/;$(MACHINETOOLSIMU)\libccd-master\include;$(MACHINETOOLSIMU)\octomap-devel\include;$(MACHINETOOLSIMU)\boost1.83.0\include\boost-1_83;$(MACHINETOOLSIMU)\embree4.3.2.x64windows\include;$(MACHINETOOLSIMU)\SimpleDelaunay;$(MACHINETOOLSIMU)\CGAL-6.0.1\include;$(MACHINETOOLSIMU)\CGAL-6.0.1\auxiliary\gmp\include;$(MACHINETOOLSIMU)\TriangleMeshDistance\include;$(MACHINETOOLSIMU)\json\include;$(MACHINETOOLSIMU)\Visual Leak Detector\include;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OpenMPSupport>true</OpenMPSupport>
+      <MinimalRebuild>false</MinimalRebuild>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/bigobj /Zm2000 %(AdditionalOptions)</AdditionalOptions>
+      <DisableSpecificWarnings>4068;4038;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\x64\release\;$(MACHINETOOLSIMU)\vtk9.3.0\lib\;$(MACHINETOOLSIMU)\qt6.2.5\lib;$(MACHINETOOLSIMU)\assimp\lib;$(MACHINETOOLSIMU)\boost1.83.0\lib\;$(MACHINETOOLSIMU)\CLAF_Mini\lib\Release;$(MACHINETOOLSIMU)\fcl\lib;$(MACHINETOOLSIMU)\libccd-master\lib;$(MACHINETOOLSIMU)\octomap-devel\lib;$(MACHINETOOLSIMU)\embree4.3.2.x64windows\lib;$(MACHINETOOLSIMU)\CGAL-6.0.1\auxiliary\gmp\lib;$(MACHINETOOLSIMU)\Visual Leak Detector\lib\Win64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>CAMToolsDll.lib;CAMToolsCuda.lib;CAMToolsOCCDll.lib;mpfr.lib;gmpxx.lib;gmp.lib;tbb12.lib;embree4.lib;dynamicedt3d.lib;octomap.lib;octomath.lib;ccd.lib;fcl.lib;CLAF_API64.lib;assimp-vc143-mt.lib;zlibstatic.lib;Qt6Core5Compat.lib;Qt6Core.lib;Qt6Gui.lib;Qt6OpenGLWidgets.lib;Qt6Sql.lib;Qt6Widgets.lib;vtkcgns-9.3.lib;vtkChartsCore-9.3.lib;vtkCommonColor-9.3.lib;vtkCommonComputationalGeometry-9.3.lib;vtkCommonCore-9.3.lib;vtkCommonDataModel-9.3.lib;vtkCommonExecutionModel-9.3.lib;vtkCommonImplicitArrays-9.3.lib;vtkCommonMath-9.3.lib;vtkCommonMisc-9.3.lib;vtkCommonSystem-9.3.lib;vtkCommonTransforms-9.3.lib;vtkDICOMParser-9.3.lib;vtkDomainsChemistry-9.3.lib;vtkDomainsChemistryOpenGL2-9.3.lib;vtkdoubleconversion-9.3.lib;vtkexodusII-9.3.lib;vtkexpat-9.3.lib;vtkFiltersAMR-9.3.lib;vtkFiltersCellGrid-9.3.lib;vtkFiltersCore-9.3.lib;vtkFiltersDSP-9.3.lib;vtkFiltersExtraction-9.3.lib;vtkFiltersFlowPaths-9.3.lib;vtkFiltersGeneral-9.3.lib;vtkFiltersGeneric-9.3.lib;vtkFiltersGeometry-9.3.lib;vtkFiltersGeometryPreview-9.3.lib;vtkFiltersHybrid-9.3.lib;vtkFiltersHyperTree-9.3.lib;vtkFiltersImaging-9.3.lib;vtkFiltersModeling-9.3.lib;vtkFiltersParallel-9.3.lib;vtkFiltersParallelImaging-9.3.lib;vtkFiltersPoints-9.3.lib;vtkFiltersProgrammable-9.3.lib;vtkFiltersReduction-9.3.lib;vtkFiltersSelection-9.3.lib;vtkFiltersSMP-9.3.lib;vtkFiltersSources-9.3.lib;vtkFiltersStatistics-9.3.lib;vtkFiltersTensor-9.3.lib;vtkFiltersTexture-9.3.lib;vtkFiltersTopology-9.3.lib;vtkFiltersVerdict-9.3.lib;vtkfmt-9.3.lib;vtkfreetype-9.3.lib;vtkGeovisCore-9.3.lib;vtkgl2ps-9.3.lib;vtkglew-9.3.lib;vtkGUISupportQt-9.3.lib;vtkGUISupportQtQuick-9.3.lib;vtkGUISupportQtSQL-9.3.lib;vtkhdf5_hl-9.3.lib;vtkhdf5-9.3.lib;vtkImagingColor-9.3.lib;vtkImagingCore-9.3.lib;vtkImagingFourier-9.3.lib;vtkImagingGeneral-9.3.lib;vtkImagingHybrid-9.3.lib;vtkImagingMath-9.3.lib;vtkImagingMorphological-9.3.lib;vtkImagingSources-9.3.lib;vtkImagingStatistics-9.3.lib;vtkImagingStencil-9.3.lib;vtkInfovisCore-9.3.lib;vtkInfovisLayout-9.3.lib;vtkInteractionImage-9.3.lib;vtkInteractionStyle-9.3.lib;vtkInteractionWidgets-9.3.lib;vtkIOAMR-9.3.lib;vtkIOAsynchronous-9.3.lib;vtkIOCellGrid-9.3.lib;vtkIOCesium3DTiles-9.3.lib;vtkIOCGNSReader-9.3.lib;vtkIOChemistry-9.3.lib;vtkIOCityGML-9.3.lib;vtkIOCONVERGECFD-9.3.lib;vtkIOCore-9.3.lib;vtkIOEnSight-9.3.lib;vtkIOExodus-9.3.lib;vtkIOExport-9.3.lib;vtkIOExportGL2PS-9.3.lib;vtkIOExportPDF-9.3.lib;vtkIOFLUENTCFF-9.3.lib;vtkIOGeometry-9.3.lib;vtkIOHDF-9.3.lib;vtkIOImage-9.3.lib;vtkIOImport-9.3.lib;vtkIOInfovis-9.3.lib;vtkIOIOSS-9.3.lib;vtkIOLegacy-9.3.lib;vtkIOLSDyna-9.3.lib;vtkIOMINC-9.3.lib;vtkIOMotionFX-9.3.lib;vtkIOMovie-9.3.lib;vtkIONetCDF-9.3.lib;vtkIOOggTheora-9.3.lib;vtkIOParallel-9.3.lib;vtkIOParallelXML-9.3.lib;vtkIOPLY-9.3.lib;vtkIOSegY-9.3.lib;vtkIOSQL-9.3.lib;vtkioss-9.3.lib;vtkIOTecplotTable-9.3.lib;vtkIOVeraOut-9.3.lib;vtkIOVideo-9.3.lib;vtkIOXML-9.3.lib;vtkIOXMLParser-9.3.lib;vtkjpeg-9.3.lib;vtkjsoncpp-9.3.lib;vtkkissfft-9.3.lib;vtklibharu-9.3.lib;vtklibproj-9.3.lib;vtklibxml2-9.3.lib;vtkloguru-9.3.lib;vtklz4-9.3.lib;vtklzma-9.3.lib;vtkmetaio-9.3.lib;vtknetcdf-9.3.lib;vtkogg-9.3.lib;vtkParallelCore-9.3.lib;vtkParallelDIY-9.3.lib;vtkpng-9.3.lib;vtkpugixml-9.3.lib;vtkRenderingAnnotation-9.3.lib;vtkRenderingCellGrid-9.3.lib;vtkRenderingContext2D-9.3.lib;vtkRenderingContextOpenGL2-9.3.lib;vtkRenderingCore-9.3.lib;vtkRenderingFreeType-9.3.lib;vtkRenderingGL2PSOpenGL2-9.3.lib;vtkRenderingHyperTreeGrid-9.3.lib;vtkRenderingImage-9.3.lib;vtkRenderingLabel-9.3.lib;vtkRenderingLICOpenGL2-9.3.lib;vtkRenderingLOD-9.3.lib;vtkRenderingOpenGL2-9.3.lib;vtkRenderingQt-9.3.lib;vtkRenderingSceneGraph-9.3.lib;vtkRenderingUI-9.3.lib;vtkRenderingVolume-9.3.lib;vtkRenderingVolumeOpenGL2-9.3.lib;vtkRenderingVtkJS-9.3.lib;vtksqlite-9.3.lib;vtksys-9.3.lib;vtkTestingRendering-9.3.lib;vtktheora-9.3.lib;vtktiff-9.3.lib;vtkverdict-9.3.lib;vtkViewsContext2D-9.3.lib;vtkViewsCore-9.3.lib;vtkViewsInfovis-9.3.lib;vtkViewsQt-9.3.lib;vtkWrappingTools-9.3.lib;vtkzlib-9.3.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>..\CAMToolsOCCDll;..\CAMToolsCuda;..\CAMToolsDll;$(MACHINETOOLSIMU)\vtk9.3.0\include\;$(MACHINETOOLSIMU)\qt6.2.5\include;$(MACHINETOOLSIMU)\qt6.2.5\include\QtGui;$(MACHINETOOLSIMU)\qt6.2.5\include\QtWidgets;$(MACHINETOOLSIMU)\qt6.2.5\include\QtOpenGLWidgets;$(MACHINETOOLSIMU)\qt6.2.5\include\QtOpenGL;$(MACHINETOOLSIMU)\qt6.2.5\include\QtCore;$(MACHINETOOLSIMU)\occ7.7.0\include\;$(MACHINETOOLSIMU)\CLAF_Mini\include;$(MACHINETOOLSIMU)\assimp\include;$(MACHINETOOLSIMU)\eigen3.4.0;$(MACHINETOOLSIMU)\fcl\include;$(MACHINETOOLSIMU)\libccd-master\include;$(MACHINETOOLSIMU)/octomap-devel/include;$(MACHINETOOLSIMU)\boost1.83.0\include\boost-1_83;$(MACHINETOOLSIMU)\embree4.3.2.x64windows\include;$(MACHINETOOLSIMU)\OpenXLSX\include;$(MACHINETOOLSIMU)\OpenXLSX\include\headers;$(MACHINETOOLSIMU)\Visual Leak Detector\include;$(MACHINETOOLSIMU)\SimpleDelaunay;$(MACHINETOOLSIMU)\CGAL-6.0.1\include;$(MACHINETOOLSIMU)\CGAL-6.0.1\auxiliary\gmp\include;$(MACHINETOOLSIMU)\TriangleMeshDistance\include;$(MACHINETOOLSIMU)\json\include;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.8\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OpenMPSupport>true</OpenMPSupport>
+      <MinimalRebuild>false</MinimalRebuild>
+      <DisableSpecificWarnings>4068;4038;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <AdditionalOptions>/bigobj %(AdditionalOptions)</AdditionalOptions>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\x64\Debug;$(MACHINETOOLSIMU)\vtk9.3.0\lib_d\;$(MACHINETOOLSIMU)\qt6.2.5\lib;$(MACHINETOOLSIMU)\assimp\lib_d;$(MACHINETOOLSIMU)\boost1.83.0\lib\;$(MACHINETOOLSIMU)\CLAF_Mini\lib\Debug;$(MACHINETOOLSIMU)\fcl\lib_d;$(MACHINETOOLSIMU)\libccd-master\libd;$(MACHINETOOLSIMU)\octomap-devel\libd;$(MACHINETOOLSIMU)\embree4.3.2.x64windows\lib;$(MACHINETOOLSIMU)\OpenXLSX\lib\debug;$(MACHINETOOLSIMU)\Visual Leak Detector\lib\Win64;$(MACHINETOOLSIMU)\CGAL-6.0.1\auxiliary\gmp\debug\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>CAMToolsCuda.lib;gmp.lib;gmpxx.lib;mpfr.lib;vld.lib;OpenXLSXd.lib;tbb12.lib;embree4.lib;dynamicedt3d.lib;octomap.lib;octomath.lib;ccd.lib;fcl.lib;assimp-vc143-mtd.lib;zlibstaticd.lib;CLAF_API64d.lib;CAMToolsDll.lib;CAMToolsOCCDll.lib;libboost_log-vc143-mt-gd-x64-1_83.lib;Qt6Core5Compat.lib;Qt6Core.lib;Qt6Gui.lib;Qt6OpenGLWidgets.lib;Qt6Sql.lib;Qt6Widgets.lib;vtkzlib-9.3d.lib;vtkWrappingTools-9.3d.lib;vtkViewsQt-9.3d.lib;vtkViewsInfovis-9.3d.lib;vtkViewsCore-9.3d.lib;vtkViewsContext2D-9.3d.lib;vtkverdict-9.3d.lib;vtktiff-9.3d.lib;vtktheora-9.3d.lib;vtkTestingRendering-9.3d.lib;vtksys-9.3d.lib;vtksqlite-9.3d.lib;vtkRenderingVtkJS-9.3d.lib;vtkRenderingVolumeOpenGL2-9.3d.lib;vtkRenderingVolume-9.3d.lib;vtkRenderingUI-9.3d.lib;vtkRenderingSceneGraph-9.3d.lib;vtkRenderingQt-9.3d.lib;vtkRenderingOpenGL2-9.3d.lib;vtkRenderingLOD-9.3d.lib;vtkRenderingLICOpenGL2-9.3d.lib;vtkRenderingLabel-9.3d.lib;vtkRenderingImage-9.3d.lib;vtkRenderingHyperTreeGrid-9.3d.lib;vtkRenderingGL2PSOpenGL2-9.3d.lib;vtkRenderingFreeType-9.3d.lib;vtkRenderingCore-9.3d.lib;vtkRenderingContextOpenGL2-9.3d.lib;vtkRenderingContext2D-9.3d.lib;vtkRenderingCellGrid-9.3d.lib;vtkRenderingAnnotation-9.3d.lib;vtkpugixml-9.3d.lib;vtkpng-9.3d.lib;vtkParallelDIY-9.3d.lib;vtkParallelCore-9.3d.lib;vtkogg-9.3d.lib;vtknetcdf-9.3d.lib;vtkmetaio-9.3d.lib;vtklzma-9.3d.lib;vtklz4-9.3d.lib;vtkloguru-9.3d.lib;vtklibxml2-9.3d.lib;vtklibproj-9.3d.lib;vtklibharu-9.3d.lib;vtkkissfft-9.3d.lib;vtkjsoncpp-9.3d.lib;vtkjpeg-9.3d.lib;vtkIOXMLParser-9.3d.lib;vtkIOXML-9.3d.lib;vtkIOVideo-9.3d.lib;vtkIOVeraOut-9.3d.lib;vtkIOTecplotTable-9.3d.lib;vtkioss-9.3d.lib;vtkIOSQL-9.3d.lib;vtkIOSegY-9.3d.lib;vtkIOPLY-9.3d.lib;vtkIOParallelXML-9.3d.lib;vtkIOParallel-9.3d.lib;vtkIOOggTheora-9.3d.lib;vtkIONetCDF-9.3d.lib;vtkIOMovie-9.3d.lib;vtkIOMotionFX-9.3d.lib;vtkIOMINC-9.3d.lib;vtkIOLSDyna-9.3d.lib;vtkIOLegacy-9.3d.lib;vtkIOIOSS-9.3d.lib;vtkIOInfovis-9.3d.lib;vtkIOImport-9.3d.lib;vtkIOImage-9.3d.lib;vtkIOHDF-9.3d.lib;vtkIOGeometry-9.3d.lib;vtkIOFLUENTCFF-9.3d.lib;vtkIOExportPDF-9.3d.lib;vtkIOExportGL2PS-9.3d.lib;vtkIOExport-9.3d.lib;vtkIOExodus-9.3d.lib;vtkIOEnSight-9.3d.lib;vtkIOCore-9.3d.lib;vtkIOCONVERGECFD-9.3d.lib;vtkIOCityGML-9.3d.lib;vtkIOChemistry-9.3d.lib;vtkIOCGNSReader-9.3d.lib;vtkIOCesium3DTiles-9.3d.lib;vtkIOCellGrid-9.3d.lib;vtkIOAsynchronous-9.3d.lib;vtkIOAMR-9.3d.lib;vtkInteractionWidgets-9.3d.lib;vtkInteractionStyle-9.3d.lib;vtkInteractionImage-9.3d.lib;vtkInfovisLayout-9.3d.lib;vtkInfovisCore-9.3d.lib;vtkImagingStencil-9.3d.lib;vtkImagingStatistics-9.3d.lib;vtkImagingSources-9.3d.lib;vtkImagingMorphological-9.3d.lib;vtkImagingMath-9.3d.lib;vtkImagingHybrid-9.3d.lib;vtkImagingGeneral-9.3d.lib;vtkImagingFourier-9.3d.lib;vtkImagingCore-9.3d.lib;vtkImagingColor-9.3d.lib;vtkhdf5-9.3d.lib;vtkhdf5_hl-9.3d.lib;vtkGUISupportQtSQL-9.3d.lib;vtkGUISupportQtQuick-9.3d.lib;vtkGUISupportQt-9.3d.lib;vtkglew-9.3d.lib;vtkgl2ps-9.3d.lib;vtkGeovisCore-9.3d.lib;vtkfreetype-9.3d.lib;vtkfmt-9.3d.lib;vtkFiltersVerdict-9.3d.lib;vtkFiltersTopology-9.3d.lib;vtkFiltersTexture-9.3d.lib;vtkFiltersTensor-9.3d.lib;vtkFiltersStatistics-9.3d.lib;vtkFiltersSources-9.3d.lib;vtkFiltersSMP-9.3d.lib;vtkFiltersSelection-9.3d.lib;vtkFiltersReduction-9.3d.lib;vtkFiltersProgrammable-9.3d.lib;vtkFiltersPoints-9.3d.lib;vtkFiltersParallelImaging-9.3d.lib;vtkFiltersParallel-9.3d.lib;vtkFiltersModeling-9.3d.lib;vtkFiltersImaging-9.3d.lib;vtkFiltersHyperTree-9.3d.lib;vtkFiltersHybrid-9.3d.lib;vtkFiltersGeometryPreview-9.3d.lib;vtkFiltersGeometry-9.3d.lib;vtkFiltersGeneric-9.3d.lib;vtkFiltersGeneral-9.3d.lib;vtkFiltersFlowPaths-9.3d.lib;vtkFiltersExtraction-9.3d.lib;vtkFiltersDSP-9.3d.lib;vtkFiltersCore-9.3d.lib;vtkFiltersCellGrid-9.3d.lib;vtkFiltersAMR-9.3d.lib;vtkexpat-9.3d.lib;vtkexodusII-9.3d.lib;vtkdoubleconversion-9.3d.lib;vtkDomainsChemistryOpenGL2-9.3d.lib;vtkDomainsChemistry-9.3d.lib;vtkDICOMParser-9.3d.lib;vtkCommonTransforms-9.3d.lib;vtkCommonSystem-9.3d.lib;vtkCommonMisc-9.3d.lib;vtkCommonMath-9.3d.lib;vtkCommonImplicitArrays-9.3d.lib;vtkCommonExecutionModel-9.3d.lib;vtkCommonDataModel-9.3d.lib;vtkCommonCore-9.3d.lib;vtkCommonComputationalGeometry-9.3d.lib;vtkCommonColor-9.3d.lib;vtkChartsCore-9.3d.lib;vtkcgns-9.3d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
+    <ClCompile>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PreprocessorDefinitions>CAMTOOLSQILIB_LIB;QT_NO_DEBUG;_DEBUG;_USE_MATH_DEFINES;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <QtMoc>
+      <PrependInclude>stdafx.h;%(PrependInclude)</PrependInclude>
+    </QtMoc>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="Configuration">
+    <ClCompile>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PreprocessorDefinitions>CAMTOOLSQILIB_LIB;QT_NO_DEBUG;_USE_MATH_DEFINES;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <QtMoc>
+      <PrependInclude>stdafx.h;%(PrependInclude)</PrependInclude>
+    </QtMoc>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="BufferData.cpp" />
+    <ClCompile Include="BufferFile.cpp" />
+    <ClCompile Include="BufferSetting.cpp" />
+    <ClCompile Include="BufferWarning.cpp" />
+    <ClCompile Include="CAMToolsDispatcher.cpp" />
+    <ClCompile Include="CBVHNode.cpp" />
+    <ClCompile Include="CBVHTree.cpp" />
+    <ClCompile Include="CCloud_Semiball.cpp" />
+    <ClCompile Include="CCloud_Semicircle.cpp" />
+    <ClCompile Include="CCloud_squareArray.cpp" />
+    <ClCompile Include="CCsvTranslator.cpp" />
+    <ClCompile Include="CCsvTranslator_tool.cpp" />
+    <ClCompile Include="CCudaDexel.cpp" />
+    <ClCompile Include="CDatabase_D.cpp" />
+    <ClCompile Include="CDatabase_fixture.cpp" />
+    <ClCompile Include="CDatabase_G.cpp" />
+    <ClCompile Include="CDatabase_H.cpp" />
+    <ClCompile Include="CDatabase_handle.cpp" />
+    <ClCompile Include="CDatabase_handleE.cpp" />
+    <ClCompile Include="CDatabase_mobile.cpp" />
+    <ClCompile Include="CDatabase_Order.cpp" />
+    <ClCompile Include="CDatabase_tool.cpp" />
+    <ClCompile Include="CDelaunayMesh.cpp" />
+    <ClCompile Include="CDelaunayToolBall.cpp" />
+    <ClCompile Include="CDelaunayToolCone.cpp" />
+    <ClCompile Include="CDelaunayToolConeArc.cpp" />
+    <ClCompile Include="CDelaunayToolFlat.cpp" />
+    <ClCompile Include="CDelaunayToolInterface.cpp" />
+    <ClCompile Include="CDelaunayToolRoundNose.cpp" />
+    <ClCompile Include="CDelaunayToolTShape.cpp" />
+    <ClCompile Include="CDexel.cpp" />
+    <ClCompile Include="CDexelArray.cpp" />
+    <ClCompile Include="CDexelCell.cpp" />
+    <ClCompile Include="CDexelObjectRaw.cpp" />
+    <ClCompile Include="CDexel_2D.cpp" />
+    <ClCompile Include="CDexel_BoundingBox.cpp" />
+    <ClCompile Include="CDexel_Segment.cpp" />
+    <ClCompile Include="CDlgFileSet.cpp" />
+    <ClCompile Include="CEmbree.cpp" />
+    <ClCompile Include="CExcelTranslator.cpp" />
+    <ClCompile Include="CFCLCollisionDetection.cpp" />
+    <ClCompile Include="CFCLObject.cpp" />
+    <ClCompile Include="CFormData.cpp" />
+    <ClCompile Include="CFormDemonMachineTool.cpp" />
+    <ClCompile Include="CFormDemonstrator.cpp" />
+    <ClCompile Include="CFormFrameSet.cpp" />
+    <ClCompile Include="CFormGCoord.cpp" />
+    <ClCompile Include="CFormHaptic.cpp" />
+    <ClCompile Include="CFormInterfaceBase.cpp" />
+    <ClCompile Include="CFormMobileController.cpp" />
+    <ClCompile Include="CFormNewMobile.cpp" />
+    <ClCompile Include="CFormNewRobot.cpp" />
+    <ClCompile Include="CFormObstacleSet.cpp" />
+    <ClCompile Include="CFormRename.cpp" />
+    <ClCompile Include="CFormSetFix.cpp" />
+    <ClCompile Include="CFormSetHandle.cpp" />
+    <ClCompile Include="CFormSetMachineCoord.cpp" />
+    <ClCompile Include="CFormSetMachineNode.cpp" />
+    <ClCompile Include="CFormSetMobile.cpp" />
+    <ClCompile Include="CFormSetTool.cpp" />
+    <ClCompile Include="CFormShowWarning.cpp" />
+    <ClCompile Include="CGAL_Delaunay.cpp" />
+    <ClCompile Include="CGAL_model_STL.cpp" />
+    <ClCompile Include="CGAL_plane.cpp" />
+    <ClCompile Include="CGCodeParse.cpp" />
+    <ClCompile Include="CGCommonFunc.cpp" />
+    <ClCompile Include="CGCompensation.cpp" />
+    <ClCompile Include="CGElement.cpp" />
+    <ClCompile Include="CGeoCircle.cpp" />
+    <ClCompile Include="CGeoMesh.cpp" />
+    <ClCompile Include="CGeoPointSet.cpp" />
+    <ClCompile Include="CGeoSegment.cpp" />
+    <ClCompile Include="CGeoTriangle.cpp" />
+    <ClCompile Include="CGPolyline.cpp" />
+    <ClCompile Include="CInfoCollision.cpp" />
+    <ClCompile Include="CInfoPart.cpp" />
+    <ClCompile Include="CMachineToolAddress.cpp" />
+    <ClCompile Include="CMachineToolKine_Interface.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleASpindleB.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleATableB.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleATableC.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleBSpindleA.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleBTableA.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleBTableC.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleCSpindleA.cpp" />
+    <ClCompile Include="CMachineToolKine_SpindleCSpindleB.cpp" />
+    <ClCompile Include="CMachineToolKine_TableATableB.cpp" />
+    <ClCompile Include="CMachineToolKine_TableATableC.cpp" />
+    <ClCompile Include="CMachineToolKine_TableBTableA.cpp" />
+    <ClCompile Include="CMachineToolKine_TableBTableC.cpp" />
+    <ClCompile Include="CMobilePart.cpp" />
+    <ClCompile Include="CMobileRecord.cpp" />
+    <ClCompile Include="CNCCompressPath.cpp" />
+    <ClCompile Include="CNCInterpolate.cpp" />
+    <ClCompile Include="command.cpp" />
+    <ClCompile Include="command_concrete.cpp" />
+    <ClCompile Include="CQScrollBar.cpp" />
+    <ClCompile Include="CRobotForce.cpp" />
+    <ClCompile Include="CRobotFrame.cpp" />
+    <ClCompile Include="CRobotHapticComm.cpp" />
+    <ClCompile Include="CRobotParaEuler.cpp" />
+    <ClCompile Include="CStringTranslator.cpp" />
+    <ClCompile Include="CTableView.cpp" />
+    <ClCompile Include="CTriDexel.cpp" />
+    <ClCompile Include="Filter_OneDimention.cpp" />
+    <ClCompile Include="Filter_SixDimention.cpp" />
+    <ClCompile Include="InfoPosMachineTool.cpp" />
+    <ClCompile Include="InfoSetting.cpp" />
+    <ClCompile Include="InfoTool.cpp" />
+    <ClCompile Include="Observer.cpp" />
+    <ClCompile Include="QBasicButton.cpp" />
+    <ClCompile Include="QBasicIconTextBtn.cpp" />
+    <ClCompile Include="QtCheckBoxDelegate.cpp" />
+    <ClCompile Include="QtWidgetsPrintView2D.cpp" />
+    <ClCompile Include="repository.cpp" />
+    <ClCompile Include="repository_boolean_simu.cpp" />
+    <ClCompile Include="repository_circum.cpp" />
+    <ClCompile Include="repository_fixture.cpp" />
+    <ClCompile Include="repository_fixtures.cpp" />
+    <ClCompile Include="repository_frame.cpp" />
+    <ClCompile Include="repository_handle.cpp" />
+    <ClCompile Include="repository_handles.cpp" />
+    <ClCompile Include="repository_handles_extension.cpp" />
+    <ClCompile Include="repository_handle_extension.cpp" />
+    <ClCompile Include="repository_machineNode.cpp" />
+    <ClCompile Include="repository_machineNode_A.cpp" />
+    <ClCompile Include="repository_machineNode_B.cpp" />
+    <ClCompile Include="repository_machineNode_Base.cpp" />
+    <ClCompile Include="repository_machineNode_C.cpp" />
+    <ClCompile Include="repository_machineNode_S.cpp" />
+    <ClCompile Include="repository_machineNode_W.cpp" />
+    <ClCompile Include="repository_machineNode_X.cpp" />
+    <ClCompile Include="repository_machineNode_Y.cpp" />
+    <ClCompile Include="repository_machineNode_Z.cpp" />
+    <ClCompile Include="repository_machineTool.cpp" />
+    <ClCompile Include="repository_machineTool_simuThread.cpp" />
+    <ClCompile Include="repository_machining_simuThread.cpp" />
+    <ClCompile Include="repository_meshDexel_simu.cpp" />
+    <ClCompile Include="repository_mobile.cpp" />
+    <ClCompile Include="repository_mobile_simuThread.cpp" />
+    <ClCompile Include="repository_path.cpp" />
+    <ClCompile Include="repository_paths.cpp" />
+    <ClCompile Include="repository_path_section.cpp" />
+    <ClCompile Include="repository_path_simuThread.cpp" />
+    <ClCompile Include="repository_path_tool.cpp" />
+    <ClCompile Include="repository_pointcloud.cpp" />
+    <ClCompile Include="repository_pointclouds.cpp" />
+    <ClCompile Include="repository_robot.cpp" />
+    <ClCompile Include="repository_robot_simuThread.cpp" />
+    <ClCompile Include="repository_simu.cpp" />
+    <ClCompile Include="repository_station.cpp" />
+    <ClCompile Include="repository_storage_D.cpp" />
+    <ClCompile Include="repository_storage_G.cpp" />
+    <ClCompile Include="repository_storage_H.cpp" />
+    <ClCompile Include="repository_storage_memory.cpp" />
+    <ClCompile Include="repository_storage_tool.cpp" />
+    <ClCompile Include="repository_tool.cpp" />
+    <ClCompile Include="repository_tools.cpp" />
+    <ClCompile Include="repository_workpiece.cpp" />
+    <ClCompile Include="robot_composite_observer.cpp" />
+    <ClCompile Include="robot_module.cpp" />
+    <ClCompile Include="Subject.cpp" />
+    <ClCompile Include="UIUtility.cpp" />
+    <ClCompile Include="visitor.cpp" />
+    <ClCompile Include="visitor_concrete.cpp" />
+    <ClCompile Include="VTK_Coord.cpp" />
+    <ClCompile Include="VTK_Lines.cpp" />
+    <ClCompile Include="VTK_STLMesh.cpp" />
+    <ClCompile Include="XThread.cpp" />
+    <ClInclude Include="BufferData.h" />
+    <ClInclude Include="BufferFile.h" />
+    <ClInclude Include="BufferSetting.h" />
+    <ClInclude Include="BufferWarning.h" />
+    <ClInclude Include="CAMToolsDispatcher.h" />
+    <ClInclude Include="camtoolsqilib_global.h" />
+    <ClInclude Include="CBVHNode.h" />
+    <ClInclude Include="CBVHTree.h" />
+    <ClInclude Include="CCloud_Semiball.h" />
+    <ClInclude Include="CCloud_Semicircle.h" />
+    <ClInclude Include="CCloud_squareArray.h" />
+    <ClInclude Include="CCsvTranslator.h" />
+    <ClInclude Include="CCudaDexel.h" />
+    <QtMoc Include="repository_boolean_simu.h" />
+    <ClInclude Include="CDexelArray.h" />
+    <QtMoc Include="repository_meshDexel_simu.h" />
+    <ClInclude Include="CDexelObjectRaw.h" />
+    <ClInclude Include="XThread.h" />
+    <QtMoc Include="CCsvTranslator_tool.h" />
+    <ClInclude Include="CDatabase_D.h" />
+    <ClInclude Include="CDatabase_fixture.h" />
+    <ClInclude Include="CDatabase_G.h" />
+    <ClInclude Include="CDatabase_H.h" />
+    <ClInclude Include="CDatabase_handle.h" />
+    <ClInclude Include="CDatabase_handleE.h" />
+    <ClInclude Include="CDatabase_Order.h" />
+    <ClInclude Include="CDatabase_tool.h" />
+    <ClInclude Include="CDelaunayMesh.h" />
+    <ClInclude Include="CDelaunayToolBall.h" />
+    <ClInclude Include="CDelaunayToolCone.h" />
+    <ClInclude Include="CDelaunayToolConeArc.h" />
+    <ClInclude Include="CDelaunayToolFlat.h" />
+    <ClInclude Include="CDelaunayToolInterface.h" />
+    <ClInclude Include="CDelaunayToolRoundNose.h" />
+    <ClInclude Include="CDelaunayToolTShape.h" />
+    <ClInclude Include="CDexel.h" />
+    <ClInclude Include="CDexelCell.h" />
+    <ClInclude Include="CDexel_2D.h" />
+    <ClInclude Include="CDexel_BoundingBox.h" />
+    <ClInclude Include="CDexel_Segment.h" />
+    <QtMoc Include="CDlgFileSet.h" />
+    <ClInclude Include="CEmbree.h" />
+    <QtMoc Include="CFormDemonMachineTool.h" />
+    <QtMoc Include="CFormSetMachineNode.h" />
+    <QtMoc Include="CFormSetHandle.h" />
+    <QtMoc Include="CFormSetTool.h" />
+    <QtMoc Include="CFormSetFix.h" />
+    <QtMoc Include="CFormShowWarning.h" />
+    <QtMoc Include="CFormData.h" />
+    <ClInclude Include="CExcelTranslator.h" />
+    <QtMoc Include="CFormSetMachineCoord.h" />
+    <QtMoc Include="CFormGCoord.h" />
+    <ClInclude Include="CGAL_Delaunay.h" />
+    <ClInclude Include="CGAL_model_STL.h" />
+    <ClInclude Include="CGAL_plane.h" />
+    <ClInclude Include="CGCodeParse.h" />
+    <ClInclude Include="CGCommonFunc.h" />
+    <ClInclude Include="CGCompensation.h" />
+    <ClInclude Include="CGElement.h" />
+    <ClInclude Include="CGeoCircle.h" />
+    <ClInclude Include="CGeoMesh.h" />
+    <ClInclude Include="CGeoPointSet.h" />
+    <ClInclude Include="CGeoSegment.h" />
+    <QtMoc Include="repository_circum.h" />
+    <ClInclude Include="CGeoTriangle.h" />
+    <ClInclude Include="CGPolyline.h" />
+    <ClInclude Include="CInfoPart.h" />
+    <ClInclude Include="CMachineToolAddress.h" />
+    <ClInclude Include="CMachineToolKine_Interface.h" />
+    <ClInclude Include="CMachineToolKine_SpindleASpindleB.h" />
+    <ClInclude Include="CMachineToolKine_SpindleATableB.h" />
+    <ClInclude Include="CMachineToolKine_SpindleATableC.h" />
+    <ClInclude Include="CMachineToolKine_SpindleBSpindleA.h" />
+    <ClInclude Include="CMachineToolKine_SpindleBTableA.h" />
+    <ClInclude Include="CMachineToolKine_SpindleBTableC.h" />
+    <ClInclude Include="CMachineToolKine_SpindleCSpindleA.h" />
+    <ClInclude Include="CMachineToolKine_SpindleCSpindleB.h" />
+    <ClInclude Include="CMachineToolKine_TableATableB.h" />
+    <ClInclude Include="CMachineToolKine_TableATableC.h" />
+    <ClInclude Include="CMachineToolKine_TableBTableA.h" />
+    <ClInclude Include="CMachineToolKine_TableBTableC.h" />
+    <ClInclude Include="CNCCompressPath.h" />
+    <ClInclude Include="CNCInterpolate.h" />
+    <QtMoc Include="CQScrollBar.h" />
+    <ClInclude Include="CStringTranslator.h" />
+    <QtMoc Include="CTableView.h" />
+    <ClInclude Include="CTriDexel.h" />
+    <QtMoc Include="QtWidgetsPrintView2D.h" />
+    <ClInclude Include="defines_cgal.h" />
+    <ClInclude Include="defines_occ.h" />
+    <ClInclude Include="InfoPosMachineTool.h" />
+    <ClInclude Include="InfoSetting.h" />
+    <ClInclude Include="InfoTool.h" />
+    <ClInclude Include="Observer.h" />
+    <ClInclude Include="repository_fixture.h" />
+    <ClInclude Include="repository_fixtures.h" />
+    <ClInclude Include="repository_handle.h" />
+    <ClInclude Include="repository_handles.h" />
+    <ClInclude Include="repository_handles_extension.h" />
+    <ClInclude Include="repository_handle_extension.h" />
+    <QtMoc Include="repository_machineNode.h" />
+    <ClInclude Include="repository_machineNode_A.h" />
+    <ClInclude Include="repository_machineNode_B.h" />
+    <ClInclude Include="repository_machineNode_Base.h" />
+    <ClInclude Include="repository_machineNode_C.h" />
+    <QtMoc Include="repository_machineNode_S.h" />
+    <ClInclude Include="repository_machineNode_W.h" />
+    <ClInclude Include="repository_machineNode_X.h" />
+    <ClInclude Include="repository_machineNode_Y.h" />
+    <ClInclude Include="repository_machineNode_Z.h" />
+    <QtMoc Include="repository_machineTool.h" />
+    <QtMoc Include="repository_machining_simuThread.h" />
+    <QtMoc Include="repository_machineTool_simuThread.h" />
+    <ClInclude Include="repository_paths.h" />
+    <ClInclude Include="repository_path_section.h" />
+    <QtMoc Include="repository_path_simuThread.h" />
+    <ClInclude Include="repository_path_tool.h" />
+    <ClInclude Include="repository_pointcloud.h" />
+    <ClInclude Include="repository_pointclouds.h" />
+    <ClInclude Include="repository_storage_D.h" />
+    <ClInclude Include="repository_storage_G.h" />
+    <ClInclude Include="repository_storage_H.h" />
+    <ClInclude Include="repository_storage_memory.h" />
+    <ClInclude Include="repository_storage_tool.h" />
+    <ClInclude Include="repository_tools.h" />
+    <ClInclude Include="Subject.h" />
+    <ClInclude Include="VTK_Lines.h" />
+    <ClInclude Include="VTK_STLMesh.h" />
+    <QtMoc Include="CFormInterfaceBase.h" />
+    <QtMoc Include="CFormNewMobile.h" />
+    <QtMoc Include="CFormHaptic.h" />
+    <ClInclude Include="CDatabase_mobile.h" />
+    <QtMoc Include="CFormSetMobile.h" />
+    <QtMoc Include="CFormMobileController.h" />
+    <ClInclude Include="CFCLCollisionDetection.h" />
+    <ClInclude Include="CFCLObject.h" />
+    <QtMoc Include="CFormObstacleSet.h" />
+    <ClInclude Include="CInfoCollision.h" />
+    <ClInclude Include="CMobilePart.h" />
+    <QtMoc Include="CMobileRecord.h" />
+    <ClInclude Include="CRobotForce.h" />
+    <ClInclude Include="CRobotFrame.h" />
+    <ClInclude Include="CRobotHapticComm.h" />
+    <ClInclude Include="CRobotParaEuler.h" />
+    <QtMoc Include="repository_simu.h" />
+    <QtMoc Include="repository_mobile_simuThread.h" />
+    <ClInclude Include="Filter_OneDimention.h" />
+    <ClInclude Include="Filter_SixDimention.h" />
+    <QtMoc Include="QtCheckBoxDelegate.h" />
+    <ClInclude Include="VTK_Coord.h" />
+    <QtMoc Include="CFormNewRobot.h" />
+    <QtMoc Include="CFormDemonstrator.h" />
+    <QtMoc Include="CFormRename.h" />
+    <QtMoc Include="CFormFrameSet.h" />
+    <ClInclude Include="command.h" />
+    <QtMoc Include="QBasicButton.h" />
+    <QtMoc Include="QBasicIconTextBtn.h" />
+    <ClInclude Include="repository_mobile.h" />
+    <QtMoc Include="repository_path.h" />
+    <QtMoc Include="repository_robot_simuThread.h" />
+    <QtMoc Include="robot_module.h" />
+    <ClInclude Include="visitor.h" />
+    <ClInclude Include="visitor_concrete.h" />
+    <QtMoc Include="command_concrete.h" />
+    <ClInclude Include="repository.h" />
+    <ClInclude Include="repository_frame.h" />
+    <QtMoc Include="repository_robot.h" />
+    <ClInclude Include="repository_station.h" />
+    <ClInclude Include="repository_tool.h" />
+    <ClInclude Include="repository_workpiece.h" />
+    <ClInclude Include="robot_composite_observer.h" />
+    <ClInclude Include="singleton.h" />
+    <ClInclude Include="UIUtility.h" />
+    <QtMoc Include="CAMToolsQiPlugin.h" />
+    <ClCompile Include="CAMToolsQiPlugin.cpp" />
+    <QtMoc Include="CAMToolsTreeModel.h" />
+    <QtMoc Include="CAMToolsTreeView.h" />
+    <ClInclude Include="CAMTools_Utility.h" />
+    <ClInclude Include="CGeoPoint3D.h" />
+    <ClInclude Include="CGeoVector3D.h" />
+    <ClInclude Include="CMathInverse.h" />
+    <ClInclude Include="CMathMatrix.h" />
+    <ClInclude Include="CRobotDH.h" />
+    <ClInclude Include="CRobotDH_Database.h" />
+    <ClInclude Include="CRobotDynamics_Interface.h" />
+    <ClInclude Include="CRobotDynamics_kdl.h" />
+    <ClInclude Include="CRobotKinematics_Interface.h" />
+    <ClInclude Include="CRobotKinematics_kdl.h" />
+    <ClInclude Include="CRobotKinematics_qrl.h" />
+    <ClInclude Include="CRobotMatrix.h" />
+    <ClInclude Include="CRobotMatrixTransfer.h" />
+    <ClInclude Include="CRobotParaJoints.h" />
+    <ClInclude Include="CRobotParaMatrixes.h" />
+    <ClInclude Include="defines_boost.h" />
+    <ClInclude Include="defines_enum.h" />
+    <ClInclude Include="defines_icon.h" />
+    <ClInclude Include="defines_qt.h" />
+    <ClInclude Include="defines_typedef.h" />
+    <ClInclude Include="defines_vtk.h" />
+    <QtMoc Include="QCAMToolsTreeWidget.h" />
+    <ClInclude Include="rc_iterator.h" />
+    <ClInclude Include="robot_component.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClCompile Include="CAMToolsTreeModel.cpp" />
+    <ClCompile Include="CAMToolsTreeView.cpp" />
+    <ClCompile Include="CAMTools_Utility.cpp" />
+    <ClCompile Include="CGeoPoint3D.cpp" />
+    <ClCompile Include="CGeoVector3D.cpp" />
+    <ClCompile Include="CMathInverse.cpp" />
+    <ClCompile Include="CMathMatrix.cpp" />
+    <ClCompile Include="CRobotDH.cpp" />
+    <ClCompile Include="CRobotDH_Database.cpp" />
+    <ClCompile Include="CRobotDynamics_Interface.cpp" />
+    <ClCompile Include="CRobotDynamics_kdl.cpp" />
+    <ClCompile Include="CRobotKinematics_Interface.cpp" />
+    <ClCompile Include="CRobotKinematics_kdl.cpp" />
+    <ClCompile Include="CRobotKinematics_qrl.cpp" />
+    <ClCompile Include="CRobotMatrix.cpp" />
+    <ClCompile Include="CRobotMatrixTransfer.cpp" />
+    <ClCompile Include="CRobotParaJoints.cpp" />
+    <ClCompile Include="CRobotParaMatrixes.cpp" />
+    <ClCompile Include="QCAMToolsTreeWidget.cpp" />
+    <ClCompile Include="rc_iterator.cpp" />
+    <ClCompile Include="robot_component.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="CDlgFileSet.ui" />
+    <QtUic Include="CFormData.ui" />
+    <QtUic Include="CFormDemonMachineTool.ui" />
+    <QtUic Include="CFormDemonstrator.ui" />
+    <QtUic Include="CFormFrameSet.ui" />
+    <QtUic Include="CFormGCoord.ui" />
+    <QtUic Include="CFormHaptic.ui" />
+    <QtUic Include="CFormMobileController.ui" />
+    <QtUic Include="CFormNewMobile.ui" />
+    <QtUic Include="CFormNewRobot.ui" />
+    <QtUic Include="CFormObstacleSet.ui" />
+    <QtUic Include="CFormRename.ui" />
+    <QtUic Include="CFormSetFix.ui" />
+    <QtUic Include="CFormSetHandle.ui" />
+    <QtUic Include="CFormSetMachineCoord.ui" />
+    <QtUic Include="CFormSetMachineNode.ui" />
+    <QtUic Include="CFormSetMobile.ui" />
+    <QtUic Include="CFormSetTool.ui" />
+    <QtUic Include="CFormShowWarning.ui" />
+    <QtUic Include="QCAMToolsTreeWidget.ui" />
+    <QtUic Include="QtWidgetsPrintView2D.ui" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">
+    <Import Project="$(QtMsBuild)\qt.targets" />
+  </ImportGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

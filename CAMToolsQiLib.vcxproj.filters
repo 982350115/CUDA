@@ -1,0 +1,1291 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="Header Files\定义">
+      <UniqueIdentifier>{50536827-1f38-4765-b250-6fd1e8bf7673}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\界面构架">
+      <UniqueIdentifier>{9a277d5a-6135-47e7-989a-f74e1f9d7955}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\算法">
+      <UniqueIdentifier>{ce74790c-9175-4b2d-8260-7ec6bfa51fcd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\界面交互">
+      <UniqueIdentifier>{e3a2eb51-7371-449c-ace3-f00543b32fff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\外设">
+      <UniqueIdentifier>{a004c326-4295-4ceb-9cbf-98d2e4545369}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CAMToolsQiPlugin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include="defines_qt.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="defines_vtk.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="defines_boost.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="defines_icon.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="defines_enum.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="defines_typedef.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="rc_iterator.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="robot_component.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CAMTools_Utility.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="singleton.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeoPoint3D.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeoVector3D.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMathInverse.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMathMatrix.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotDH.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotDH_Database.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotDynamics_Interface.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotDynamics_kdl.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotKinematics_Interface.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotKinematics_kdl.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotKinematics_qrl.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotMatrix.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotMatrixTransfer.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotParaJoints.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotParaMatrixes.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClCompile Include="CAMToolsDispatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_station.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_robot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_frame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_tool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_workpiece.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="visitor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="visitor_concrete.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_path.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormNewRobot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QBasicButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QBasicIconTextBtn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_mobile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="robot_module.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BufferSetting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_robot_simuThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormDemonstrator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormRename.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormFrameSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VTK_Coord.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormInterfaceBase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotParaEuler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_simu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormNewMobile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_mobile_simuThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormHaptic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotHapticComm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Filter_OneDimention.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Filter_SixDimention.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotForce.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_mobile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMobilePart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMobileRecord.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormSetMobile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormMobileController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFCLCollisionDetection.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFCLObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CInfoCollision.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormObstacleSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QtCheckBoxDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VTK_Lines.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGeoSegment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VTK_STLMesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_circum.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CTriDexel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDexel_2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDexel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDexel_Segment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CEmbree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CStringTranslator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machining_simuThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_tools.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_paths.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_fixture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_handle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_X.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_Y.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_Z.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_A.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_B.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_C.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CInfoPart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_S.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_Base.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineTool_simuThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_path_section.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGElement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGCommonFunc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGCodeParse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGCompensation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_path_tool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QtWidgetsPrintView2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormDemonMachineTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BufferWarning.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormSetMachineNode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_Interface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleASpindleB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleBSpindleA.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleCSpindleA.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleCSpindleB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_TableATableB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_TableATableC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_TableBTableA.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_TableBTableC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleATableB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleATableC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleBTableA.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolKine_SpindleBTableC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CNCInterpolate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_handles.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_storage_tool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_fixtures.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_storage_memory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_handle_extension.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormSetHandle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_handles_extension.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormSetTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_machineNode_W.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormSetFix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_tool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_fixture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_handle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_handleE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormShowWarning.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Observer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Subject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMachineToolAddress.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_storage_H.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_storage_D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_H.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CExcelTranslator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CCsvTranslator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CCsvTranslator_tool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InfoSetting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InfoPosMachineTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormSetMachineCoord.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_storage_G.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CFormGCoord.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_G.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CTableView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BufferFile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CQScrollBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDlgFileSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDatabase_Order.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_path_simuThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDexel_BoundingBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDexelCell.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGeoPointSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGAL_model_STL.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGAL_plane.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayToolInterface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InfoTool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayToolFlat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayMesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CCloud_Semicircle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CCloud_squareArray.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayToolBall.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CCloud_Semiball.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_pointclouds.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_pointcloud.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BufferData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGAL_Delaunay.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGeoTriangle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGeoMesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CBVHNode.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayToolCone.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayToolConeArc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayToolRoundNose.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDelaunayToolTShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGPolyline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CNCCompressPath.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGeoCircle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="XThread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CCudaDexel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CBVHTree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_boolean_simu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDexelArray.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="repository_meshDexel_simu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CDexelObjectRaw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="QCAMToolsTreeWidget.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CAMToolsTreeView.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CAMToolsTreeModel.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CAMToolsQiPlugin.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="command_concrete.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormNewRobot.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="QBasicButton.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="QBasicIconTextBtn.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_robot.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_robot_simuThread.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormDemonstrator.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormRename.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormFrameSet.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormInterfaceBase.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormNewMobile.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_simu.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_mobile_simuThread.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormHaptic.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CMobileRecord.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormSetMobile.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormMobileController.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormObstacleSet.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="QtCheckBoxDelegate.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_circum.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_machining_simuThread.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_machineTool_simuThread.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="QtWidgetsPrintView2D.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormDemonMachineTool.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormSetMachineNode.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_machineTool.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormSetHandle.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormSetTool.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormSetFix.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormShowWarning.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormData.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_machineNode_S.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="CCsvTranslator_tool.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormSetMachineCoord.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CFormGCoord.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CTableView.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CQScrollBar.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="CDlgFileSet.h">
+      <Filter>Header Files\界面交互</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_path.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_machineNode.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="robot_module.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_path_simuThread.h">
+      <Filter>Header Files\界面构架</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_boolean_simu.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="repository_meshDexel_simu.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CAMToolsTreeModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CAMToolsTreeView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QCAMToolsTreeWidget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="robot_component.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="rc_iterator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMathInverse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CMathMatrix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotDH.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotDH_Database.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotDynamics_Interface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotDynamics_kdl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotKinematics_Interface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotKinematics_kdl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotKinematics_qrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotMatrix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotMatrixTransfer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotParaJoints.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CRobotParaMatrixes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGeoPoint3D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CGeoVector3D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CAMTools_Utility.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UIUtility.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="command.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="command_concrete.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="robot_composite_observer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="QCAMToolsTreeWidget.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormNewRobot.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormDemonstrator.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormRename.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormFrameSet.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormNewMobile.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormHaptic.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormSetMobile.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormMobileController.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormObstacleSet.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="QtWidgetsPrintView2D.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormDemonMachineTool.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormSetMachineNode.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormSetHandle.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormSetTool.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormSetFix.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormShowWarning.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormData.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormSetMachineCoord.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CFormGCoord.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtUic Include="CDlgFileSet.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="camtoolsqilib_global.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="UIUtility.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="command.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="robot_composite_observer.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CAMToolsDispatcher.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_station.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_frame.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_tool.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_workpiece.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="visitor.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="visitor_concrete.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_mobile.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="VTK_Coord.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotParaEuler.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotFrame.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotHapticComm.h">
+      <Filter>Header Files\外设</Filter>
+    </ClInclude>
+    <ClInclude Include="Filter_SixDimention.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="Filter_OneDimention.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMobilePart.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CRobotForce.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_mobile.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CFCLObject.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CFCLCollisionDetection.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CInfoCollision.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VTK_Lines.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeoSegment.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="VTK_STLMesh.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="CStringTranslator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_tools.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_paths.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_handle.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_fixture.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_X.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_Y.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_Z.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_A.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_B.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_C.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CInfoPart.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_Base.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CGCommonFunc.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGElement.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_path_section.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CGCodeParse.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGCompensation.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_path_tool.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_Interface.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleASpindleB.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleATableB.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleATableC.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleBSpindleA.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleBTableA.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleBTableC.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleCSpindleA.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_SpindleCSpindleB.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_TableATableB.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_TableATableC.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_TableBTableA.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolKine_TableBTableC.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_handles.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_storage_tool.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_fixtures.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_storage_memory.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_handle_extension.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_handles_extension.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_machineNode_W.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_tool.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_fixture.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_handle.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_handleE.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="BufferWarning.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="Observer.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="Subject.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="BufferSetting.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="CMachineToolAddress.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_storage_D.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_storage_H.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_H.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_D.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CExcelTranslator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CCsvTranslator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InfoSetting.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InfoPosMachineTool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_G.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_storage_G.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="BufferFile.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="CDatabase_Order.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="defines_occ.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="defines_cgal.h">
+      <Filter>Header Files\定义</Filter>
+    </ClInclude>
+    <ClInclude Include="CGAL_plane.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGAL_model_STL.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CEmbree.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDexelCell.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDexel_Segment.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDexel_BoundingBox.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDexel_2D.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDexel.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CTriDexel.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="InfoTool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_pointclouds.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayToolInterface.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayToolFlat.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayToolBall.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CCloud_Semiball.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CCloud_Semicircle.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CCloud_squareArray.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayMesh.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="repository_pointcloud.h">
+      <Filter>Header Files\界面构架</Filter>
+    </ClInclude>
+    <ClInclude Include="BufferData.h">
+      <Filter>Header Files\界面交互</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeoPointSet.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeoTriangle.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGAL_Delaunay.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeoMesh.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CBVHNode.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayToolCone.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayToolConeArc.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayToolRoundNose.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CDelaunayToolTShape.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGPolyline.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CNCInterpolate.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CNCCompressPath.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CGeoCircle.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="XThread.h">
+      <Filter>Header Files\算法</Filter>
+    </ClInclude>
+    <ClInclude Include="CCudaDexel.h">
+      <Filter>Header Files\外设</Filter>
+    </ClInclude>
+    <ClInclude Include="CBVHTree.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CDexelArray.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CDexelObjectRaw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

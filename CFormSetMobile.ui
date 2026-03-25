@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CFormSetMobileClass</class>
+ <widget class="QDialog" name="CFormSetMobileClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>424</width>
+    <height>835</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>CFormSetMobile</string>
+  </property>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>171</width>
+     <height>231</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>图片</string>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout_2">
+    <item>
+     <widget class="QLabel" name="label_graph_mobile">
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+      <property name="scaledContents">
+       <bool>false</bool>
+      </property>
+      <property name="margin">
+       <number>0</number>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="pushBt_UploadGraph">
+      <property name="text">
+       <string>上传图片</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_2">
+   <property name="geometry">
+    <rect>
+     <x>190</x>
+     <y>10</y>
+     <width>81</width>
+     <height>231</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>自由度</string>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QCheckBox" name="checkBox_x">
+      <property name="text">
+       <string>X平动</string>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCheckBox" name="checkBox_y">
+      <property name="text">
+       <string>Y平动</string>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCheckBox" name="checkBox_z">
+      <property name="text">
+       <string>Z平动</string>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCheckBox" name="checkBox_rx">
+      <property name="text">
+       <string>X转动</string>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCheckBox" name="checkBox_ry">
+      <property name="text">
+       <string>Y转动</string>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QCheckBox" name="checkBox_rz">
+      <property name="text">
+       <string>Z转动</string>
+      </property>
+      <property name="checked">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_3">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>10</y>
+     <width>131</width>
+     <height>231</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>与世界坐标系关系</string>
+   </property>
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="5" column="2">
+     <widget class="QLabel" name="label_12">
+      <property name="text">
+       <string>°</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="2">
+     <widget class="QLabel" name="label_10">
+      <property name="text">
+       <string>°</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="lineEdit_Gy">
+      <property name="text">
+       <string>0</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="2">
+     <widget class="QLabel" name="label_9">
+      <property name="text">
+       <string>mm</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="2">
+     <widget class="QLabel" name="label_11">
+      <property name="text">
+       <string>°</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QLabel" name="label_3">
+      <property name="text">
+       <string>Z:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="1">
+     <widget class="QLineEdit" name="lineEdit_Gry">
+      <property name="text">
+       <string>0</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="lineEdit_Gx">
+      <property name="text">
+       <string>0</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="2">
+     <widget class="QLabel" name="label_7">
+      <property name="text">
+       <string>mm</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="2">
+     <widget class="QLabel" name="label_8">
+      <property name="text">
+       <string>mm</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="0">
+     <widget class="QLabel" name="label_5">
+      <property name="text">
+       <string>RY:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="0">
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>X:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QLabel" name="label_4">
+      <property name="text">
+       <string>RX:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QLineEdit" name="lineEdit_Gz">
+      <property name="text">
+       <string>0</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>Y:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="1">
+     <widget class="QLineEdit" name="lineEdit_Grz">
+      <property name="text">
+       <string>0</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="0">
+     <widget class="QLabel" name="label_6">
+      <property name="text">
+       <string>RZ:</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="1">
+     <widget class="QLineEdit" name="lineEdit_Grx">
+      <property name="text">
+       <string>0</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_4">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>520</y>
+     <width>401</width>
+     <height>231</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>模型导入</string>
+   </property>
+   <widget class="QTableWidget" name="tableWidget_inputModel">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>20</y>
+      <width>381</width>
+      <height>171</height>
+     </rect>
+    </property>
+    <property name="columnCount">
+     <number>0</number>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushBt_InputModel">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>200</y>
+      <width>75</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>导入模型</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_5">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>240</y>
+     <width>401</width>
+     <height>271</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>法兰与机器人基坐标系位姿关系</string>
+   </property>
+   <widget class="QTableWidget" name="tableWidget_flange">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>30</y>
+      <width>251</width>
+      <height>231</height>
+     </rect>
+    </property>
+    <property name="columnCount">
+     <number>0</number>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_14">
+    <property name="geometry">
+     <rect>
+      <x>370</x>
+      <y>30</y>
+      <width>22</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>mm</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_15">
+    <property name="geometry">
+     <rect>
+      <x>281</x>
+      <y>94</y>
+      <width>19</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Z:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_16">
+    <property name="geometry">
+     <rect>
+      <x>370</x>
+      <y>62</y>
+      <width>22</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>mm</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_17">
+    <property name="geometry">
+     <rect>
+      <x>281</x>
+      <y>30</y>
+      <width>19</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>X:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_18">
+    <property name="geometry">
+     <rect>
+      <x>281</x>
+      <y>62</y>
+      <width>19</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Y:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_19">
+    <property name="geometry">
+     <rect>
+      <x>370</x>
+      <y>158</y>
+      <width>22</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>°</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_20">
+    <property name="geometry">
+     <rect>
+      <x>370</x>
+      <y>94</y>
+      <width>22</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>mm</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_Frz">
+    <property name="geometry">
+     <rect>
+      <x>306</x>
+      <y>190</y>
+      <width>58</width>
+      <height>21</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_21">
+    <property name="geometry">
+     <rect>
+      <x>370</x>
+      <y>190</y>
+      <width>22</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>°</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_22">
+    <property name="geometry">
+     <rect>
+      <x>281</x>
+      <y>126</y>
+      <width>19</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>RX:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_23">
+    <property name="geometry">
+     <rect>
+      <x>370</x>
+      <y>126</y>
+      <width>22</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>°</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_Fry">
+    <property name="geometry">
+     <rect>
+      <x>306</x>
+      <y>158</y>
+      <width>58</width>
+      <height>21</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_Fx">
+    <property name="geometry">
+     <rect>
+      <x>306</x>
+      <y>30</y>
+      <width>58</width>
+      <height>21</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_24">
+    <property name="geometry">
+     <rect>
+      <x>281</x>
+      <y>158</y>
+      <width>19</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>RY:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_Frx">
+    <property name="geometry">
+     <rect>
+      <x>306</x>
+      <y>126</y>
+      <width>58</width>
+      <height>21</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_25">
+    <property name="geometry">
+     <rect>
+      <x>281</x>
+      <y>190</y>
+      <width>19</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>RZ:</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_Fy">
+    <property name="geometry">
+     <rect>
+      <x>306</x>
+      <y>62</y>
+      <width>58</width>
+      <height>21</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineEdit_Fz">
+    <property name="geometry">
+     <rect>
+      <x>306</x>
+      <y>94</y>
+      <width>58</width>
+      <height>21</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushBt_addFlange">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>230</y>
+      <width>111</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>增加</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="layoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>770</y>
+     <width>401</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QLabel" name="label_13">
+      <property name="text">
+       <string>移动机器人名称：</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLineEdit" name="lineEdit_fileName"/>
+    </item>
+    <item>
+     <widget class="QPushButton" name="pushButton">
+      <property name="text">
+       <string>确认保存</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>pushBt_UploadGraph</sender>
+   <signal>clicked()</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotUploadPicture()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>105</x>
+     <y>219</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>5</x>
+     <y>245</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>checkBox_x</sender>
+   <signal>clicked(bool)</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotCheckX(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>215</x>
+     <y>53</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>276</x>
+     <y>0</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>checkBox_y</sender>
+   <signal>clicked(bool)</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotCheckY(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>241</x>
+     <y>83</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>256</x>
+     <y>0</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>checkBox_z</sender>
+   <signal>clicked(bool)</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotCheckZ(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>222</x>
+     <y>109</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>196</x>
+     <y>0</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>checkBox_rx</sender>
+   <signal>clicked(bool)</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotCheckRX(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>242</x>
+     <y>142</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>202</x>
+     <y>0</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>checkBox_ry</sender>
+   <signal>clicked(bool)</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotCheckRY(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>209</x>
+     <y>179</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>248</x>
+     <y>0</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>checkBox_rz</sender>
+   <signal>clicked(bool)</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotCheckRZ(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>226</x>
+     <y>212</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>253</x>
+     <y>0</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pushBt_addFlange</sender>
+   <signal>clicked()</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotAddFlange()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>351</x>
+     <y>473</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>423</x>
+     <y>467</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pushBt_InputModel</sender>
+   <signal>clicked()</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotInputModel()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>208</x>
+     <y>734</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>576</x>
+     <y>728</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>pushButton</sender>
+   <signal>clicked()</signal>
+   <receiver>CFormSetMobileClass</receiver>
+   <slot>slotSave()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>374</x>
+     <y>786</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>374</x>
+     <y>812</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+ <slots>
+  <slot>slotUploadPicture()</slot>
+  <slot>slotCheckX(bool)</slot>
+  <slot>slotCheckY(bool)</slot>
+  <slot>slotCheckZ(bool)</slot>
+  <slot>slotCheckRX(bool)</slot>
+  <slot>slotCheckRY(bool)</slot>
+  <slot>slotCheckRZ(bool)</slot>
+  <slot>slotAddFlange()</slot>
+  <slot>slotInputModel()</slot>
+  <slot>slotSave()</slot>
+ </slots>
+</ui>

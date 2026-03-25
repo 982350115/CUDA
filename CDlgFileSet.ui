@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CDlgFileSetClass</class>
+ <widget class="QDialog" name="CDlgFileSetClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>916</width>
+    <height>516</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>CDlgFileSet</string>
+  </property>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>431</width>
+     <height>341</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>G代码中的非标指令</string>
+   </property>
+   <widget class="QTableWidget" name="tableWidget_Unstandard">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>20</y>
+      <width>411</width>
+      <height>311</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_2">
+   <property name="geometry">
+    <rect>
+     <x>470</x>
+     <y>10</y>
+     <width>431</width>
+     <height>341</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>对应的标准G代码指令</string>
+   </property>
+   <widget class="QTableWidget" name="tableWidget_Standard">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>20</y>
+      <width>411</width>
+      <height>311</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_3">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>360</y>
+     <width>891</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>提示：</string>
+   </property>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>20</y>
+      <width>771</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>用分号“;”隔开关键词，例如：G代码中非标指令行“G65 P9015 A90.000 C270.000” 需要替换成 “G68.2 P1 Q123 X0 Y0 I0.0 J90.0 K270.0 ”</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>50</y>
+      <width>771</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>左侧设置为：G代码中非标指令行“G65 P9015; A;C” ,右侧设置为&quot;G68.2 P1 Q123 X0 Y0; I;K&quot;</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="pushBt_OK">
+   <property name="geometry">
+    <rect>
+     <x>420</x>
+     <y>460</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>确定</string>
+   </property>
+  </widget>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources/>
+ <connections/>
+</ui>
